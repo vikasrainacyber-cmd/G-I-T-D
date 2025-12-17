@@ -1,0 +1,5 @@
+{
+  "name": "AI-TBD - Insider Threat Detector",
+  "description": "Advanced detection system for insider risks, shadow personas, linguistic drift, and prompting deviation with chaos injection capabilities.",
+  "requestFramePermissions": []
+}
